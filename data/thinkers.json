@@ -1,0 +1,1750 @@
+[
+  {
+    "id": "thales",
+    "name": "Thales",
+    "wikidataId": "Q36303",
+    "lane": "yunan-roma",
+    "school": "doga-antik",
+    "birth": -624,
+    "death": -546,
+    "circa": true,
+    "place": "Miletos, İyonya",
+    "ideas": [
+      "Evrenin ilk ilkesi (arkhe) sudur; doğa olayları mitlerle değil doğa içi nedenlerle açıklanır.",
+      "Her şey canlılık ve hareket ilkesiyle doludur.",
+      "Geometrik akıl yürütme doğayı anlamanın temel aracıdır."
+    ],
+    "works": ["Doğrudan yazılı eseri günümüze ulaşmamıştır"],
+    "themes": ["bilginin-kaynagi", "evrim-degisim"],
+    "sources": ["Aristoteles, Metafizik", "Stanford Encyclopedia of Philosophy: Presocratic Philosophy"]
+  },
+  {
+    "id": "anaksimandros",
+    "name": "Anaksimandros",
+    "wikidataId": "Q42458",
+    "lane": "yunan-roma",
+    "school": "evrimci",
+    "birth": -610,
+    "death": -546,
+    "circa": true,
+    "place": "Miletos, İyonya",
+    "ideas": [
+      "Her şeyin ilk ilkesi belirsiz ve sınırsız olan Apeiron'dur.",
+      "Canlılar başlangıçta nemli ortamda doğmuş, zamanla değişerek kara yaşamına uyum sağlamıştır.",
+      "İnsan uzun bakım gereksinimi nedeniyle daha eski canlı türlerinden türemiştir."
+    ],
+    "works": ["Doğa Üzerine (parçalar)"],
+    "themes": ["evrim-degisim", "bilginin-kaynagi"],
+    "sources": ["Simplicius, Fizik Üzerine", "Stanford Encyclopedia of Philosophy: Presocratic Philosophy"]
+  },
+  {
+    "id": "herakleitos",
+    "name": "Herakleitos",
+    "wikidataId": "Q41155",
+    "lane": "yunan-roma",
+    "school": "doga-antik",
+    "birth": -535,
+    "death": -475,
+    "circa": true,
+    "place": "Efesos, İyonya",
+    "ideas": [
+      "Her şey sürekli bir akış ve değişim içindedir (panta rhei); aynı nehre iki kez girilemez.",
+      "Değişimin ardındaki akılcı düzen ve ölçü Logos'tur.",
+      "Zıtların çatışması varlığın ve uyumun temel dinamiğidir."
+    ],
+    "works": ["Doğa Üzerine (fragmanlar)"],
+    "themes": ["evrim-degisim", "bilginin-kaynagi"],
+    "sources": ["Diogenes Laertios, Ünlü Filozofların Yaşamları", "Stanford Encyclopedia of Philosophy: Heraclitus"]
+  },
+  {
+    "id": "parmenides",
+    "name": "Parmenides",
+    "wikidataId": "Q125551",
+    "lane": "yunan-roma",
+    "school": "doga-antik",
+    "birth": -515,
+    "death": -450,
+    "circa": true,
+    "place": "Elea, Güney İtalya",
+    "ideas": [
+      "Varlık vardır, yokluk yoktur; gerçek varlık doğmamış, yok olmaz ve değişmezdir.",
+      "Duyuların sunduğu değişim ve çokluk yanıltıcıdır; hakikat akılla kavranır.",
+      "Düşünme ile varlık aynı şeydir."
+    ],
+    "works": ["Doğa Üzerine (şiir fragmanları)"],
+    "themes": ["bilginin-kaynagi", "evrim-degisim"],
+    "sources": ["Stanford Encyclopedia of Philosophy: Parmenides"]
+  },
+  {
+    "id": "empedokles",
+    "name": "Empedokles",
+    "wikidataId": "Q83353",
+    "lane": "yunan-roma",
+    "school": "evrimci",
+    "birth": -494,
+    "death": -434,
+    "circa": true,
+    "place": "Akragas, Sicilya",
+    "ideas": [
+      "Evren dört temel kökten (toprak, su, hava, ateş) oluşur; Sevgi birleştirir, Nefret ayırır.",
+      "Canlı organlar ve biçimler başlangıçta rastgele birleşmiş, yalnızca uyum sağlayabilenler hayatta kalmıştır.",
+      "Algı, benzerin benzeri tanımasıyla gerçekleşir."
+    ],
+    "works": ["Doğa Üzerine", "Arınmalar (fragmanlar)"],
+    "themes": ["evrim-degisim", "ruh-beden"],
+    "sources": ["Aristoteles, Fizik", "Stanford Encyclopedia of Philosophy: Empedocles"]
+  },
+  {
+    "id": "demokritos",
+    "name": "Demokritos",
+    "wikidataId": "Q41980",
+    "lane": "yunan-roma",
+    "school": "doga-antik",
+    "birth": -460,
+    "death": -370,
+    "circa": true,
+    "place": "Abdera, Trakya",
+    "ideas": [
+      "Gerçeklik yalnızca bölünemez atomlar ve boşluktan ibarettir.",
+      "Tüm doğa olayları atomların mekanik hareketi ve çarpışmasıyla açıklanır.",
+      "Ruh da ince ve hareketli atomlardan oluşur; dinginlik (euthymia) iyi yaşamın ölçütüdür."
+    ],
+    "works": ["Büyük Evren Düzeni (fragmanlar)"],
+    "themes": ["ruh-beden", "bilginin-kaynagi", "etik-iyi-yasam", "ozgur-irade"],
+    "sources": ["Stanford Encyclopedia of Philosophy: Democritus"]
+  },
+  {
+    "id": "sokrates",
+    "name": "Sokrates",
+    "wikidataId": "Q913",
+    "lane": "yunan-roma",
+    "school": "platoncu",
+    "birth": -470,
+    "death": -399,
+    "circa": true,
+    "place": "Atina, Antik Yunanistan",
+    "ideas": [
+      "Sorgulanmamış yaşam yaşanmaya değer değildir; bilgelik bilmediğini bilmekle başlar.",
+      "Diyalog ve doğurtma yöntemiyle (maieutike) evrensel ahlaki tanımlara ulaşılır.",
+      "Erdem bilgidir; hiç kimse bilerek kötülük yapmaz."
+    ],
+    "works": ["Yazılı eser bırakmamıştır (Platon ve Ksenophon diyalogları)"],
+    "themes": ["etik-iyi-yasam", "bilginin-kaynagi", "ozgur-irade"],
+    "sources": ["Platon, Sokrates'in Savunması", "Stanford Encyclopedia of Philosophy: Socrates"]
+  },
+  {
+    "id": "platon",
+    "name": "Platon",
+    "wikidataId": "Q859",
+    "lane": "yunan-roma",
+    "school": "platoncu",
+    "birth": -427,
+    "death": -347,
+    "circa": true,
+    "place": "Atina, Antik Yunanistan",
+    "ideas": [
+      "Duyular dünyası değişkendir; gerçek ve kalıcı varlık İdealar dünyasındadır.",
+      "Bilgi, ruhun doğuştan sahip olduğu İdeaları anımsamasıdır (anamnesis).",
+      "Adil bir toplum bilgelik, cesaret ve ölçülülüğün uyumuna dayanır."
+    ],
+    "works": ["Devlet", "Şölen", "Phaidon", "Theaitetos"],
+    "themes": ["ruh-beden", "bilginin-kaynagi", "etik-iyi-yasam"],
+    "sources": ["Platon, Devlet", "Stanford Encyclopedia of Philosophy: Plato"]
+  },
+  {
+    "id": "aristoteles",
+    "name": "Aristoteles",
+    "wikidataId": "Q868",
+    "lane": "yunan-roma",
+    "school": "aristotelesci",
+    "birth": -384,
+    "death": -322,
+    "circa": false,
+    "place": "Stagira / Atina",
+    "ideas": [
+      "Formlar şeylerden ayrı bir dünyada değil, tikel varlıkların içindedir.",
+      "Her değişimi anlamak için dört neden (maddi, formel, fail, ereksel) incelenmelidir.",
+      "Erdem, iki aşırılık arasındaki altın orta noktayı akılla bulma alışkanlığıdır."
+    ],
+    "works": ["Metafizik", "Nikomakhos'a Etik", "Organon", "Politika"],
+    "themes": ["ruh-beden", "bilginin-kaynagi", "etik-iyi-yasam", "tanrinin-varligi"],
+    "sources": ["Aristoteles, Metafizik", "Stanford Encyclopedia of Philosophy: Aristotle"]
+  },
+  {
+    "id": "epikuros",
+    "name": "Epiküros",
+    "wikidataId": "Q43216",
+    "lane": "yunan-roma",
+    "school": "stoa-epikur",
+    "birth": -341,
+    "death": -270,
+    "circa": false,
+    "place": "Samos / Atina",
+    "ideas": [
+      "Mutluluk, bedensel acıdan ve ruhsal kaygıdan kurtulmuş dinginliktir (ataraksia).",
+      "Atomların sapması (clinamen) katı belirlenimciliği kırarak özgür iradeye yer açar.",
+      "Ölüm korkusu yersizdir; biz varken ölüm yoktur, ölüm varken biz yokuz."
+    ],
+    "works": ["Menoikeus'a Mektup", "Temel Öğretiler"],
+    "themes": ["etik-iyi-yasam", "ozgur-irade", "ruh-beden"],
+    "sources": ["Diogenes Laertios, X. Kitap", "Stanford Encyclopedia of Philosophy: Epicurus"]
+  },
+  {
+    "id": "zenon-kibris",
+    "name": "Kıbrıslı Zenon",
+    "wikidataId": "Q171303",
+    "lane": "yunan-roma",
+    "school": "stoa-epikur",
+    "birth": -334,
+    "death": -262,
+    "circa": true,
+    "place": "Kition / Atina",
+    "ideas": [
+      "Mutluluk, doğaya ve evrensel akla (Logos) uygun yaşamaktan geçer.",
+      "Tek gerçek iyi erdemdir; zenginlik veya yoksulluk ahlaken kayıtsızdır.",
+      "İnsanlar tek bir kozmik kentin (kozmopolis) eşit yurttaşlarıdır."
+    ],
+    "works": ["Devlet (kayıp fragmanlar)"],
+    "themes": ["etik-iyi-yasam", "ozgur-irade", "tanrinin-varligi"],
+    "sources": ["Stanford Encyclopedia of Philosophy: Stoicism"]
+  },
+  {
+    "id": "lucretius",
+    "name": "Lucretius",
+    "wikidataId": "Q47154",
+    "lane": "yunan-roma",
+    "school": "evrimci",
+    "birth": -99,
+    "death": -55,
+    "circa": true,
+    "place": "Roma",
+    "ideas": [
+      "Evren doğaüstü müdahale olmadan atomların çarpışması ve yasalı hareketiyle oluşmuştur.",
+      "Yeryüzü başlangıçta birçok canlı formu üretmiş, yalnızca üreyip uyum sağlayanlar sürmüştür.",
+      "İnsan toplumu, dil ve teknoloji doğadan öğrenerek aşamalı biçimde gelişmiştir."
+    ],
+    "works": ["De Rerum Natura (Şeylerin Doğası Üzerine)"],
+    "themes": ["evrim-degisim", "ruh-beden", "ozgur-irade"],
+    "sources": ["Lucretius, De Rerum Natura", "Stanford Encyclopedia of Philosophy: Lucretius"]
+  },
+  {
+    "id": "epiktetos",
+    "name": "Epiktetos",
+    "wikidataId": "Q183144",
+    "lane": "yunan-roma",
+    "school": "stoa-epikur",
+    "birth": 50,
+    "death": 135,
+    "circa": true,
+    "place": "Hierapolis (Pamukkale) / Nikopolis",
+    "ideas": [
+      "Şeyler ikiye ayrılır: elimizde olanlar (yargı, arzu, eylem) ve olmayanlar.",
+      "Bizi sarsan olayların kendisi değil, onlara yüklediğimiz yargılardır.",
+      "İçsel özgürlük dışsal kölelik koşullarında bile korunabilir."
+    ],
+    "works": ["Düşünceler ve Sohbetler", "El Kitabı (Enkheiridion)"],
+    "themes": ["etik-iyi-yasam", "ozgur-irade"],
+    "sources": ["Arrianos, Epiktetos'un Söylevleri", "Stanford Encyclopedia of Philosophy: Epictetus"]
+  },
+  {
+    "id": "marcus-aurelius",
+    "name": "Marcus Aurelius",
+    "wikidataId": "Q1430",
+    "lane": "yunan-roma",
+    "school": "stoa-epikur",
+    "birth": 121,
+    "death": 180,
+    "circa": false,
+    "place": "Roma",
+    "ideas": [
+      "İnsan, evrensel akılla yönetilen bir bütünün parçasıdır ve ortak iyilik için görevlidir.",
+      "Zihinsel kale (içsel sığınak) dışsal karmaşaya karşı sükûnet sağlar.",
+      "Her şey sürekli dönüşüm halindedir; değişimi kabullenmek bilgeliktir."
+    ],
+    "works": ["Kendime Düşünceler (Ta Eis Heauton)"],
+    "themes": ["etik-iyi-yasam", "evrim-degisim"],
+    "sources": ["Marcus Aurelius, Kendime Düşünceler", "Stanford Encyclopedia of Philosophy: Marcus Aurelius"]
+  },
+  {
+    "id": "plotinos",
+    "name": "Plotinos",
+    "wikidataId": "Q134189",
+    "lane": "yunan-roma",
+    "school": "platoncu",
+    "birth": 204,
+    "death": 270,
+    "circa": true,
+    "place": "İskenderiye / Roma",
+    "ideas": [
+      "Her şey tanımlanamaz mutlak kaynak olan 'Bir'den taşma (sudûr) yoluyla var olur.",
+      "Varlık basamakları: Bir, Akıl (Nous), Ruh (Psykhe) ve madde.",
+      "Ruhun amacı içe dönüş ve arınmayla Bir'e yeniden yükselmektir."
+    ],
+    "works": ["Enneadlar (Dokuzluklar)"],
+    "themes": ["ruh-beden", "tanrinin-varligi"],
+    "sources": ["Stanford Encyclopedia of Philosophy: Plotinus"]
+  },
+  {
+    "id": "cahiz",
+    "name": "Câhiz",
+    "wikidataId": "Q268905",
+    "lane": "islam",
+    "school": "evrimci",
+    "birth": 776,
+    "death": 868,
+    "circa": true,
+    "place": "Basra / Bağdat",
+    "ideas": [
+      "Canlılar besin ve hayatta kalma için sürekli bir mücadele içindedir.",
+      "Çevre koşulları hayvanların fiziksel özelliklerinde zamanla dönüşüme yol açar.",
+      "Doğadaki türler arasında gözleme dayalı dereceli bir süreklilik vardır."
+    ],
+    "works": ["Kitâbü'l-Hayevân", "Kitâbü'l-Beyân ve't-Tebyîn"],
+    "themes": ["evrim-degisim", "bilginin-kaynagi"],
+    "sources": ["Câhiz, Kitâbü'l-Hayevân", "TDV İslam Ansiklopedisi: Câhiz"]
+  },
+  {
+    "id": "kindi",
+    "name": "Kindî",
+    "wikidataId": "Q180758",
+    "lane": "islam",
+    "school": "kelam-islam",
+    "birth": 801,
+    "death": 873,
+    "circa": true,
+    "place": "Kûfe / Bağdat",
+    "ideas": [
+      "Hakikat nereden gelirse gelsin kabul edilmelidir; felsefe ile vahiy çelişmez.",
+      "Evren zaman içinde yoktan yaratılmıştır; sonsuz bir geçmiş mümkün değildir.",
+      "İlk felsefe, İlk Hakikat olan Tanrı'nın bilgisidir."
+    ],
+    "works": ["İlk Felsefe Üzerine", "Üzüntüden Kurtulma Yolları"],
+    "themes": ["tanrinin-varligi", "bilginin-kaynagi"],
+    "sources": ["Stanford Encyclopedia of Philosophy: al-Kindi", "TDV İslam Ansiklopedisi: Kindî"]
+  },
+  {
+    "id": "farabi",
+    "name": "Fârâbî",
+    "wikidataId": "Q160460",
+    "lane": "islam",
+    "school": "aristotelesci",
+    "birth": 872,
+    "death": 950,
+    "circa": true,
+    "place": "Farab / Bağdat / Halep",
+    "ideas": [
+      "Platon ve Aristoteles felsefesini sudûr kuramı çerçevesinde uzlaştırmıştır.",
+      "Erdemli şehir (el-Medînetü'l-Fâzıla), insanların mutluluğa ulaşmak için yardımlaştığı toplumdur.",
+      "Etkin Akıl (Faal Akıl), insan zihninin hakikati kavramasını sağlar."
+    ],
+    "works": ["El-Medînetü'l-Fâzıla", "İhsâü'l-Ulûm"],
+    "themes": ["etik-iyi-yasam", "tanrinin-varligi", "bilginin-kaynagi"],
+    "sources": ["Stanford Encyclopedia of Philosophy: al-Farabi", "TDV İslam Ansiklopedisi: Fârâbî"]
+  },
+  {
+    "id": "ebu-bekir-razi",
+    "name": "Ebû Bekir er-Râzî",
+    "wikidataId": "Q183293",
+    "lane": "islam",
+    "school": "kelam-islam",
+    "birth": 865,
+    "death": 925,
+    "circa": true,
+    "place": "Rey / Bağdat",
+    "ideas": [
+      "Akıl tüm insanlara eşit verilmiş en yüce rehberdir.",
+      "Deneysel tıp gözlemi otoriteye körü körüne bağlılıktan üstündür.",
+      "Ruhsal tıp (et-Tıbbü'r-Rûhânî) tutkuları akılla dengelemeyi öğretir."
+    ],
+    "works": ["Et-Tıbbü'r-Rûhânî", "El-Hâvî"],
+    "themes": ["bilginin-kaynagi", "etik-iyi-yasam", "ruh-beden"],
+    "sources": ["TDV İslam Ansiklopedisi: Ebû Bekir er-Râzî"]
+  },
+  {
+    "id": "ibn-miskeveyh",
+    "name": "İbn Miskeveyh",
+    "wikidataId": "Q739822",
+    "lane": "islam",
+    "school": "evrimci",
+    "birth": 932,
+    "death": 1030,
+    "circa": true,
+    "place": "Rey / İsfahan",
+    "ideas": [
+      "Ahlak doğuştan değişmez değildir; eğitim ve alışkanlıkla geliştirilebilir.",
+      "Varlık basamakları minerallerden bitkilere, hayvanlara ve insana doğru derece derece yükselir.",
+      "İnsani olgunluk ancak toplumsal dostluk ve adalet içinde gerçekleşir."
+    ],
+    "works": ["Tehzîbü'l-Ahlâk", "El-Fevzü'l-Asgar"],
+    "themes": ["evrim-degisim", "etik-iyi-yasam"],
+    "sources": ["TDV İslam Ansiklopedisi: İbn Miskeveyh"]
+  },
+  {
+    "id": "ibn-heysem",
+    "name": "İbn Heysem (Alhazen)",
+    "wikidataId": "Q11104",
+    "lane": "islam",
+    "school": "empirist",
+    "birth": 965,
+    "death": 1040,
+    "circa": true,
+    "place": "Basra / Kahire",
+    "ideas": [
+      "Bilimsel bilgi kontrollü deney, gözlem ve matematiksel kanıtlamanın birleşimine dayanır.",
+      "Görme, gözden çıkan ışınlarla değil nesneden gelen ışığın göze ulaşmasıyla gerçekleşir.",
+      "Doğayı araştıran kişi kendi varsayımlarından bile şüphe etmelidir."
+    ],
+    "works": ["Kitâbü'l-Menâzır (Optik Kitabı)"],
+    "themes": ["bilginin-kaynagi"],
+    "sources": ["TDV İslam Ansiklopedisi: İbnü'l-Heysem", "Stanford Encyclopedia of Philosophy: Arabic Philosophy"]
+  },
+  {
+    "id": "biruni",
+    "name": "Bîrûnî",
+    "wikidataId": "Q11826",
+    "lane": "islam",
+    "school": "empirist",
+    "birth": 973,
+    "death": 1048,
+    "circa": true,
+    "place": "Harezm / Gazne",
+    "ideas": [
+      "Doğa bilimleri ve kültür incelemeleri önyargısız gözlem ve karşılaştırmalı ölçüm gerektirir.",
+      "Yerkürenin yarıçapını trigonometriyle şaşırtıcı doğrulukla hesaplamıştır.",
+      "Başka uygarlıkların (Hindistan) düşüncesini kendi kavramlarıyla anlamaya çalışmıştır."
+    ],
+    "works": ["Tahkîku Mâ li'l-Hind", "El-Kânûnü'l-Mes'ûdî"],
+    "themes": ["bilginin-kaynagi", "evrim-degisim"],
+    "sources": ["TDV İslam Ansiklopedisi: Bîrûnî"]
+  },
+  {
+    "id": "ibn-sina",
+    "name": "İbn Sînâ",
+    "wikidataId": "Q8011",
+    "lane": "islam",
+    "school": "aristotelesci",
+    "birth": 980,
+    "death": 1037,
+    "circa": false,
+    "place": "Buhara / Hemedan",
+    "ideas": [
+      "Varlık Zorunlu Varlık (Vâcibü'l-Vücûd) ve mümkün varlıklar olarak ikiye ayrılır.",
+      "Uçan Adam düşünce deneyiyle ruhun bedenden bağımsız öz-bilincini kanıtlamıştır.",
+      "Öz (mahiyet) ile varoluş (vücûd) ayrımı Ortaçağ metafiziğini derinden etkilemiştir."
+    ],
+    "works": ["Kitâbü'ş-Şifâ", "El-İşârât ve't-Tenbîhât", "El-Kânûn fi't-Tıb"],
+    "themes": ["ruh-beden", "tanrinin-varligi", "bilginin-kaynagi"],
+    "sources": ["Stanford Encyclopedia of Philosophy: Ibn Sina", "TDV İslam Ansiklopedisi: İbn Sînâ"]
+  },
+  {
+    "id": "gazali",
+    "name": "Gazâlî",
+    "wikidataId": "Q9546",
+    "lane": "islam",
+    "school": "kelam-islam",
+    "birth": 1058,
+    "death": 1111,
+    "circa": false,
+    "place": "Tûs / Bağdat",
+    "ideas": [
+      "Doğa olayları arasındaki 'zorunlu' nedensellik değil, Tanrı'nın süreklilik kıldığı alışkanlıktır.",
+      "Yöntemli şüpheden kalbi sezgi (keşf) ve kesinliğe (yakîn) ulaşılır.",
+      "Metafizikte filozofların tutarsızlıklarını eleştirirken mantığı savunmuştur."
+    ],
+    "works": ["Tehâfütü'l-Felâsife", "El-Münkız mine'd-Dalâl", "İhyâu Ulûmi'd-Dîn"],
+    "themes": ["bilginin-kaynagi", "tanrinin-varligi", "ozgur-irade"],
+    "sources": ["Stanford Encyclopedia of Philosophy: al-Ghazali", "TDV İslam Ansiklopedisi: Gazâlî"]
+  },
+  {
+    "id": "ibn-bacce",
+    "name": "İbn Bâcce",
+    "wikidataId": "Q11362",
+    "lane": "islam",
+    "school": "aristotelesci",
+    "birth": 1085,
+    "death": 1138,
+    "circa": true,
+    "place": "Saragossa / Fas",
+    "ideas": [
+      "Bozulmuş bir toplumda filozof içsel arınma ve akılla 'yalnızın yönetimi'ni kurabilir.",
+      "İnsan aklı aşamalı olarak Faal Akıl ile birleşmeye (ittisal) yükselebilir.",
+      "Endülüs'te Aristotelesçi doğa ve siyaset felsefesinin öncüsüdür."
+    ],
+    "works": ["Tedbîrü'l-Mütevahhid"],
+    "themes": ["etik-iyi-yasam", "bilginin-kaynagi"],
+    "sources": ["Stanford Encyclopedia of Philosophy: Ibn Bajja"]
+  },
+  {
+    "id": "ibn-tufeyl",
+    "name": "İbn Tufeyl",
+    "wikidataId": "Q299807",
+    "lane": "islam",
+    "school": "kelam-islam",
+    "birth": 1105,
+    "death": 1185,
+    "circa": true,
+    "place": "Gırnata / Marakeş",
+    "ideas": [
+      "Issız bir adada büyüyen Hayy bin Yakzân yalnızca gözlem ve akılla hakikate ulaşabilir.",
+      "Doğa araştırması, akıl yürütme ve mistik sezgi aynı gerçeğe çıkar.",
+      "Felsefi hakikat ile toplumsal din sembolik düzeyde uyumludur."
+    ],
+    "works": ["Hayy bin Yakzân"],
+    "themes": ["bilginin-kaynagi", "tanrinin-varligi", "evrim-degisim"],
+    "sources": ["TDV İslam Ansiklopedisi: İbn Tufeyl"]
+  },
+  {
+    "id": "ibn-rusd",
+    "name": "İbn Rüşd",
+    "wikidataId": "Q39837",
+    "lane": "islam",
+    "school": "aristotelesci",
+    "birth": 1126,
+    "death": 1198,
+    "circa": false,
+    "place": "Kurtuba (Endülüs)",
+    "ideas": [
+      "Felsefe ile din (akıl ile vahiy) aynı hakikatin iki farklı ifadesidir ve çelişmez.",
+      "Aristoteles'in metinlerini özgün biçimine döndürerek hem İslam hem Latin dünyasını şekillendirmiştir.",
+      "Evrenin nedensellik düzeni Tanrı'nın bilgeliğinin zorunlu yansımasıdır."
+    ],
+    "works": ["Tehâfütü't-Tehâfüt", "Faslü'l-Makâl", "Büyük Aristoteles Şerhleri"],
+    "themes": ["tanrinin-varligi", "bilginin-kaynagi", "ruh-beden"],
+    "sources": ["İbn Rüşd, Faslü'l-Makâl", "Stanford Encyclopedia of Philosophy: Ibn Rushd"]
+  },
+  {
+    "id": "ibn-arabi",
+    "name": "İbn Arabî",
+    "wikidataId": "Q217126",
+    "lane": "islam",
+    "school": "tasavvuf",
+    "birth": 1165,
+    "death": 1240,
+    "circa": false,
+    "place": "Mürsiye / Konya / Şam",
+    "ideas": [
+      "Vahdet-i Vücûd: gerçek varlık birdir, tüm evren ilahi isimlerin tecellisidir.",
+      "İnsân-ı Kâmil, varlığın tüm boyutlarını kendinde toplayan aynadır.",
+      "Aşk ve hayal gücü (berzah) aklın sınırlarını aşan hakikat bilgisini taşır."
+    ],
+    "works": ["Fusûsü'l-Hikem", "El-Fütûhâtü'l-Mekkiyye"],
+    "themes": ["tanrinin-varligi", "ruh-beden", "bilginin-kaynagi"],
+    "sources": ["Stanford Encyclopedia of Philosophy: Ibn 'Arabi", "TDV İslam Ansiklopedisi: İbnü'l-Arabî"]
+  },
+  {
+    "id": "ibn-haldun",
+    "name": "İbn Haldun",
+    "wikidataId": "Q9294",
+    "lane": "islam",
+    "school": "evrimci",
+    "birth": 1332,
+    "death": 1406,
+    "circa": false,
+    "place": "Tunus / Kahire",
+    "ideas": [
+      "Tarih ve toplumlar doğa yasalarına benzer içsel nedensellik yasalarıyla (umran ilmi) ilerler.",
+      "Devletler asabiyet (toplumsal dayanışma) ile kurulur, yerleşik lüksle çözülür.",
+      "Varlık basamakları minerallerden bitkilere, hayvanlara ve insana doğru tedrici bir geçiş gösterir."
+    ],
+    "works": ["Mukaddime", "Kitâbü'l-İber"],
+    "themes": ["evrim-degisim", "etik-iyi-yasam", "bilginin-kaynagi"],
+    "sources": ["İbn Haldun, Mukaddime", "TDV İslam Ansiklopedisi: İbn Haldun"]
+  },
+  {
+    "id": "yajnavalkya",
+    "name": "Yājñavalkya",
+    "wikidataId": "Q734636",
+    "lane": "hindistan",
+    "school": "hint-budist",
+    "birth": -700,
+    "death": -620,
+    "circa": true,
+    "place": "Videha, Kuzey Hindistan",
+    "ideas": [
+      "Bireysel öz (Atman) ile evrensel mutlak gerçeklik (Brahman) özdeştir.",
+      "Nihai gerçeklik 'ne bu, ne o' (neti neti) diyerek kavramsal sınırların ötesinde kavranır.",
+      "Kişinin arzuları ve eylemleri (karma) yeniden doğuş döngüsünü belirler."
+    ],
+    "works": ["Bṛhadāraṇyaka Upaniṣad (diyaloglar)"],
+    "themes": ["ruh-beden", "tanrinin-varligi", "bilginin-kaynagi"],
+    "sources": ["Bṛhadāraṇyaka Upaniṣad", "Stanford Encyclopedia of Philosophy: Indian Epistemology"]
+  },
+  {
+    "id": "mahavira",
+    "name": "Mahāvīra",
+    "wikidataId": "Q9422",
+    "lane": "hindistan",
+    "school": "hint-budist",
+    "birth": -599,
+    "death": -527,
+    "circa": true,
+    "place": "Vaiśālī, Hindistan",
+    "ideas": [
+      "Hiçbir canlıya zarar vermeme (ahimsa) en yüce ahlaki ilkedir.",
+      "Çok-yönlülük (anekāntavāda): gerçeklik tek bir bakış açısına indirgenemez.",
+      "Her ruh (jīva) kendi çabası ve arınmasıyla kurtuluşa (mokşa) ulaşabilir."
+    ],
+    "works": ["Jaina Āgama geleneği"],
+    "themes": ["etik-iyi-yasam", "bilginin-kaynagi", "ruh-beden"],
+    "sources": ["Encyclopaedia Britannica: Mahavira"]
+  },
+  {
+    "id": "buda",
+    "name": "Gautama Buda",
+    "wikidataId": "Q9441",
+    "lane": "hindistan",
+    "school": "hint-budist",
+    "birth": -563,
+    "death": -483,
+    "circa": true,
+    "place": "Lumbini / Kuzey Hindistan",
+    "ideas": [
+      "Varoluşun temelinde acı (dukkha) vardır ve acının kaynağı arzu ile bağlanmadır.",
+      "Her şey süreksizdir (anicca) ve kalıcı bir tözsel benlik (anatta) yoktur.",
+      "Orta Yol ve Sekiz Aşamalı Asil Yol aracılığıyla uyanışa ulaşılır."
+    ],
+    "works": ["Dhammapada", "Sutta Pitaka"],
+    "themes": ["etik-iyi-yasam", "evrim-degisim", "ruh-beden"],
+    "sources": ["Stanford Encyclopedia of Philosophy: Buddha"]
+  },
+  {
+    "id": "patanjali",
+    "name": "Patañjali",
+    "wikidataId": "Q231680",
+    "lane": "hindistan",
+    "school": "hint-budist",
+    "birth": -150,
+    "death": -80,
+    "circa": true,
+    "place": "Hindistan",
+    "ideas": [
+      "Yoga, zihnin dalgalanmalarını (citta-vritti) dindirerek berrak farkındalığa ulaşmaktır.",
+      "Sekiz basamaklı disiplin etik arınma, odaklanma ve derin meditasyonu birleştirir.",
+      "Saf bilinç (puruşa) ile doğa/madde (prakriti) birbirinden ayırt edilir."
+    ],
+    "works": ["Yoga Sūtra"],
+    "themes": ["ruh-beden", "etik-iyi-yasam"],
+    "sources": ["Patañjali, Yoga Sūtra"]
+  },
+  {
+    "id": "nagarjuna",
+    "name": "Nāgārjuna",
+    "wikidataId": "Q189235",
+    "lane": "hindistan",
+    "school": "hint-budist",
+    "birth": 150,
+    "death": 250,
+    "circa": true,
+    "place": "Güney Hindistan",
+    "ideas": [
+      "Tüm fenomenler bağımlı ortaya çıkışla var olur; hiçbir şey kendinden varlığa sahip değildir.",
+      "Boşluk (śūnyatā), mutlak yokluk değil, her şeyin ilişkisel ve koşullu oluşudur.",
+      "Gündelik uzlaşımsal hakikat ile nihai hakikat birbirini dışlamaz."
+    ],
+    "works": ["Mūlamadhyamakakārikā"],
+    "themes": ["bilginin-kaynagi", "evrim-degisim"],
+    "sources": ["Stanford Encyclopedia of Philosophy: Nagarjuna"]
+  },
+  {
+    "id": "vasubandhu",
+    "name": "Vasubandhu",
+    "wikidataId": "Q316343",
+    "lane": "hindistan",
+    "school": "hint-budist",
+    "birth": 316,
+    "death": 396,
+    "circa": true,
+    "place": "Puruşapura (Peşaver)",
+    "ideas": [
+      "Deneyimlediğimiz dış dünya bilincin dönüşümlerinden ayrı düşünülemez (Yogācāra).",
+      "Alışkanlık izleri taşıyan derin depo bilinci (ālaya-vijñāna) sürekliliği açıklar.",
+      "Öznel-nesnel ikiliğini aşmak uyanışın kapısını açar."
+    ],
+    "works": ["Abhidharmakośa", "Triṃśikā (Otuz Dize)"],
+    "themes": ["ruh-beden", "bilginin-kaynagi"],
+    "sources": ["Stanford Encyclopedia of Philosophy: Vasubandhu"]
+  },
+  {
+    "id": "sankara",
+    "name": "Adi Şankara",
+    "wikidataId": "Q180967",
+    "lane": "hindistan",
+    "school": "hint-budist",
+    "birth": 788,
+    "death": 820,
+    "circa": true,
+    "place": "Kaladi, Kerala",
+    "ideas": [
+      "Advaita Vedānta (İkiliksizlik): yalnızca Brahman gerçektir, çokluk görünüşten (māyā) ibarettir.",
+      "Bireysel ruh (Atman) özünde Brahman ile birdir.",
+      "Kurtuluş ritüellerden değil, cehaleti (avidyā) dağıtan bilgiden (jnāna) doğar."
+    ],
+    "works": ["Brahmasūtrabhāṣya", "Vivekacūḍāmaṇi"],
+    "themes": ["ruh-beden", "tanrinin-varligi", "bilginin-kaynagi"],
+    "sources": ["Stanford Encyclopedia of Philosophy: Shankara"]
+  },
+  {
+    "id": "ramanuja",
+    "name": "Rāmānuja",
+    "wikidataId": "Q1741798",
+    "lane": "hindistan",
+    "school": "hint-budist",
+    "birth": 1017,
+    "death": 1137,
+    "circa": true,
+    "place": "Sriperumbudur, Tamil Nadu",
+    "ideas": [
+      "Nitelikli İkiliksizlik (Viśiṣṭādvaita): ruhlar ve evren Tanrı'nın bedenidir; birliği korurken farkı silmez.",
+      "Tanrı'ya sevgiyle adanma (bhakti) kurtuluşun ana yoludur.",
+      "Dünya yanılsama değil, Tanrı'nın gerçek yaratımıdır."
+    ],
+    "works": ["Śrībhāṣya"],
+    "themes": ["tanrinin-varligi", "ruh-beden", "etik-iyi-yasam"],
+    "sources": ["Stanford Encyclopedia of Philosophy: Ramanuja"]
+  },
+  {
+    "id": "tagore",
+    "name": "Rabindranath Tagore",
+    "wikidataId": "Q7241",
+    "lane": "hindistan",
+    "school": "varoluscu",
+    "birth": 1861,
+    "death": 1941,
+    "circa": false,
+    "place": "Kalküta, Hindistan",
+    "ideas": [
+      "Evrensel hümanizm dar milliyetçiliğin ve mekanik modernleşmenin ötesindedir.",
+      "İnsan ile doğa arasındaki yaratıcı uyum sanat ve özgürlükle ifade edilir.",
+      "Eğitim ezbere değil doğayla temas ve özgür meraka dayanmalıdır."
+    ],
+    "works": ["Gitanjali", "İnsanın Dini", "Milliyetçilik"],
+    "themes": ["etik-iyi-yasam", "ozgur-irade"],
+    "sources": ["Nobel Foundation: Rabindranath Tagore"]
+  },
+  {
+    "id": "amartya-sen",
+    "name": "Amartya Sen",
+    "wikidataId": "Q131995",
+    "lane": "hindistan",
+    "school": "varoluscu",
+    "birth": 1933,
+    "death": null,
+    "circa": false,
+    "place": "Santiniketan / Cambridge",
+    "ideas": [
+      "Kalkınma yalnızca gelir artışı değil, insanların gerçek özgürlük ve yapabilirliklerinin (capabilities) genişlemesidir.",
+      "Adalet soyut ideal kurumlardan çok gerçek yaşamlardaki somut adaletsizlikleri azaltmaya odaklanmalıdır.",
+      "Kamusal akıl yürütme ve demokrasi kıtlıkları önlemede belirleyicidir."
+    ],
+    "works": ["Özgürlükle Kalkınma", "Adalet Düşüncesi"],
+    "themes": ["etik-iyi-yasam", "ozgur-irade"],
+    "sources": ["Nobel Foundation: Amartya Sen"]
+  },
+  {
+    "id": "laozi",
+    "name": "Laozi",
+    "wikidataId": "Q9333",
+    "lane": "cin",
+    "school": "cin-dusunce",
+    "birth": -601,
+    "death": -531,
+    "circa": true,
+    "place": "Chu Devleti, Çin",
+    "ideas": [
+      "Adlandırılabilen Dao mutlak Dao değildir; her şeyin kaynağı doğal akıştır.",
+      "Zorlamasız eylem (wuwei) su gibi yumuşaklıkla en güçlü direnci aşar.",
+      "Sadeliğe ve doğallığa dönüş toplumsal çatışmayı azaltır."
+    ],
+    "works": ["Dao De Jing"],
+    "themes": ["evrim-degisim", "etik-iyi-yasam", "bilginin-kaynagi"],
+    "sources": ["Stanford Encyclopedia of Philosophy: Laozi"]
+  },
+  {
+    "id": "konfucyus",
+    "name": "Konfüçyüs",
+    "wikidataId": "Q4604",
+    "lane": "cin",
+    "school": "cin-dusunce",
+    "birth": -551,
+    "death": -479,
+    "circa": false,
+    "place": "Lu Devleti, Çin",
+    "ideas": [
+      "Toplumsal uyumun temeli insancıllık (ren) ve törensel doğruluktur (li).",
+      "İyi yönetim zorbalıkla değil, yöneticinin ahlaki örnekliği (de) ile sağlanır.",
+      "Sürekli kendini eğitmek ve aile içi saygı ahlaki olgunlaşmanın başlangıcıdır."
+    ],
+    "works": ["Konuşmalar (Lunyu)"],
+    "themes": ["etik-iyi-yasam"],
+    "sources": ["Konfüçyüs, Konuşmalar", "Stanford Encyclopedia of Philosophy: Confucius"]
+  },
+  {
+    "id": "mozi",
+    "name": "Mozi",
+    "wikidataId": "Q273026",
+    "lane": "cin",
+    "school": "cin-dusunce",
+    "birth": -470,
+    "death": -391,
+    "circa": true,
+    "place": "Lu / Song, Çin",
+    "ideas": [
+      "Ayrım gözetmeyen evrensel sevgi (jian'ai) aileci kayırmacılığın yerini almalıdır.",
+      "Saldırgan savaşlar hem ahlaken yanlış hem de toplumsal açıdan yıkıcıdır.",
+      "Kurallar ve gelenekler halkın somut yararına göre değerlendirilmelidir."
+    ],
+    "works": ["Mozi"],
+    "themes": ["etik-iyi-yasam", "bilginin-kaynagi"],
+    "sources": ["Stanford Encyclopedia of Philosophy: Mohism"]
+  },
+  {
+    "id": "mengzi",
+    "name": "Mengzi (Mencius)",
+    "wikidataId": "Q188903",
+    "lane": "cin",
+    "school": "cin-dusunce",
+    "birth": -372,
+    "death": -289,
+    "circa": true,
+    "place": "Zou Devleti, Çin",
+    "ideas": [
+      "İnsan doğası özünde iyidir; merhamet ve utanma duyguları doğuştan filizlenir.",
+      "Halkın refahını gözetmeyen hükümdar Göğün Yetkisini (Tianming) kaybeder.",
+      "Ahlaki gelişim bu doğal iyi filizleri beslemekle gerçekleşir."
+    ],
+    "works": ["Mengzi"],
+    "themes": ["etik-iyi-yasam", "ozgur-irade"],
+    "sources": ["Stanford Encyclopedia of Philosophy: Mencius"]
+  },
+  {
+    "id": "zhuangzi",
+    "name": "Zhuangzi",
+    "wikidataId": "Q47739",
+    "lane": "cin",
+    "school": "cin-dusunce",
+    "birth": -369,
+    "death": -286,
+    "circa": true,
+    "place": "Meng, Çin",
+    "ideas": [
+      "Doğal akışa (Dao) zorlamasız uyum insanı katı toplumsal kalıplardan özgürleştirir.",
+      "Perspektif göreliliği: iyi-kötü, rüya-gerçek (kelebek rüyası) bakış açısına bağlıdır.",
+      "Her şey büyük bir dönüşüm sürecinin parçasıdır."
+    ],
+    "works": ["Zhuangzi"],
+    "themes": ["evrim-degisim", "bilginin-kaynagi", "etik-iyi-yasam"],
+    "sources": ["Stanford Encyclopedia of Philosophy: Zhuangzi"]
+  },
+  {
+    "id": "xunzi",
+    "name": "Xunzi",
+    "wikidataId": "Q216072",
+    "lane": "cin",
+    "school": "cin-dusunce",
+    "birth": -310,
+    "death": -235,
+    "circa": true,
+    "place": "Zhao / Qi, Çin",
+    "ideas": [
+      "İnsan doğası ham haliyle bencil eğilimlidir; iyilik eğitim ve törenle (li) kazanılır.",
+      "Doğa (Tian) ahlaki müdahalelerde bulunmaz, kendi yasalı düzenine göre işler.",
+      "Açık ve tutarlı adlandırma (zhengming) toplumsal düzenin temelidir."
+    ],
+    "works": ["Xunzi"],
+    "themes": ["etik-iyi-yasam", "bilginin-kaynagi"],
+    "sources": ["Stanford Encyclopedia of Philosophy: Xunzi"]
+  },
+  {
+    "id": "han-feizi",
+    "name": "Han Feizi",
+    "wikidataId": "Q27651",
+    "lane": "cin",
+    "school": "cin-dusunce",
+    "birth": -280,
+    "death": -233,
+    "circa": true,
+    "place": "Han Devleti / Qin",
+    "ideas": [
+      "Devlet yöneticinin erdemine değil, açık ve nesnel yasalara (fa) dayanmalıdır.",
+      "Ödül ve ceza mekanizmaları çıkar çatışmalarını kontrol altında tutar.",
+      "Tarihsel koşullar değiştikçe yönetim yöntemleri de değişmelidir."
+    ],
+    "works": ["Han Feizi"],
+    "themes": ["etik-iyi-yasam", "evrim-degisim"],
+    "sources": ["Stanford Encyclopedia of Philosophy: Legalism in Chinese Philosophy"]
+  },
+  {
+    "id": "huineng",
+    "name": "Huineng",
+    "wikidataId": "Q345012",
+    "lane": "cin",
+    "school": "hint-budist",
+    "birth": 638,
+    "death": 713,
+    "circa": false,
+    "place": "Guangdong, Çin",
+    "ideas": [
+      "Uyanış uzun aşamalardan ziyade zihnin öz doğasını doğrudan görmekle (ani aydınlanma) olur.",
+      "Buda doğası tüm varlıklarda zaten mevcuttur.",
+      "Meditasyon ile bilgelik birbirinden ayrı iki etkinlik değildir."
+    ],
+    "works": ["Altıncı Patrik Platform Sūtrası"],
+    "themes": ["ruh-beden", "bilginin-kaynagi"],
+    "sources": ["Encyclopaedia Britannica: Huineng"]
+  },
+  {
+    "id": "zhu-xi",
+    "name": "Zhu Xi",
+    "wikidataId": "Q9397",
+    "lane": "cin",
+    "school": "cin-dusunce",
+    "birth": 1130,
+    "death": 1200,
+    "circa": false,
+    "place": "Fujian, Çin",
+    "ideas": [
+      "Evren düzenleyici ilke (Li) ile yaşamsal madde/enerjinin (Qi) birliğinden oluşur.",
+      "Şeylerin doğasını araştırmak (gewu) ahlaki bilgeliğin yoludur.",
+      "Dört Kitap derlemesiyle Neo-Konfüçyüsçülüğü yüzyıllar boyunca belirlemiştir."
+    ],
+    "works": ["Dört Kitap Yorumları", "Zhuzi Yulei"],
+    "themes": ["bilginin-kaynagi", "etik-iyi-yasam"],
+    "sources": ["Stanford Encyclopedia of Philosophy: Zhu Xi"]
+  },
+  {
+    "id": "wang-yangming",
+    "name": "Wang Yangming",
+    "wikidataId": "Q378283",
+    "lane": "cin",
+    "school": "cin-dusunce",
+    "birth": 1472,
+    "death": 1529,
+    "circa": false,
+    "place": "Zhejiang, Çin",
+    "ideas": [
+      "Bilgi ile eylem birdir (zhixing heyi): gerçek bilgi eyleme dönüşendir.",
+      "Doğuştan ahlaki bilme (liangzhi) dışsal kitaplardan önce kendi zihnimizdedir.",
+      "Zihnin dışında ayrı bir ahlaki ilke aranmamalıdır."
+    ],
+    "works": ["Büyük Öğrenme Soruları", "Chuanxilu"],
+    "themes": ["bilginin-kaynagi", "etik-iyi-yasam", "ozgur-irade"],
+    "sources": ["Stanford Encyclopedia of Philosophy: Wang Yangming"]
+  },
+  {
+    "id": "augustinus",
+    "name": "Augustinus",
+    "wikidataId": "Q8018",
+    "lane": "avrupa",
+    "school": "platoncu",
+    "birth": 354,
+    "death": 430,
+    "circa": false,
+    "place": "Thagaste / Hippo Regius",
+    "ideas": [
+      "Şüphe etsem bile şüphe eden bir ben vardır; içsel deneyim kesinliğin kapısıdır.",
+      "Kötülük bağımsız bir töz değil, iyiliğin eksikliği ve özgür iradenin sapmasıdır.",
+      "Zaman fiziksel bir nesne değil, ruhun geçmişi anımsaması ve geleceği beklemesidir."
+    ],
+    "works": ["İtiraflar", "Tanrı Devleti"],
+    "themes": ["ozgur-irade", "tanrinin-varligi", "ruh-beden"],
+    "sources": ["Stanford Encyclopedia of Philosophy: Saint Augustine"]
+  },
+  {
+    "id": "aquinas",
+    "name": "Thomas Aquinas",
+    "wikidataId": "Q9438",
+    "lane": "avrupa",
+    "school": "aristotelesci",
+    "birth": 1225,
+    "death": 1274,
+    "circa": false,
+    "place": "Napoli / Paris",
+    "ideas": [
+      "Akıl ve iman birbirini tamamlar; doğal akıl Tanrı'nın varlığını beş yolla gösterebilir.",
+      "Aristotelesçi metafiziği Hristiyan teolojisiyle sistematik bir sentezde birleştirmiştir.",
+      "Doğal yasa (lex naturalis), insan aklının iyiyi kötüyü ayırt etme kapasitesidir."
+    ],
+    "works": ["Summa Theologiae", "Summa contra Gentiles"],
+    "themes": ["tanrinin-varligi", "etik-iyi-yasam", "ruh-beden"],
+    "sources": ["Thomas Aquinas, Summa Theologiae", "Stanford Encyclopedia of Philosophy: Aquinas"]
+  },
+  {
+    "id": "ockham",
+    "name": "Ockhamlı William",
+    "wikidataId": "Q43936",
+    "lane": "avrupa",
+    "school": "empirist",
+    "birth": 1287,
+    "death": 1347,
+    "circa": true,
+    "place": "Ockham, İngiltere / Münih",
+    "ideas": [
+      "Ockham'ın Usturası: zorunluluk olmadıkça varlıklar ve açıklamalar çoğaltılmamalıdır.",
+      "Tümeller gerçek dışsal varlıklar değil, yalnızca zihinsel ve dilsel adlardır (nominalizm).",
+      "Deneysel tikel bilgi soyut metafizik varsayımlardan daha temeldir."
+    ],
+    "works": ["Summa Logicae"],
+    "themes": ["bilginin-kaynagi", "tanrinin-varligi"],
+    "sources": ["Stanford Encyclopedia of Philosophy: William of Ockham"]
+  },
+  {
+    "id": "francis-bacon",
+    "name": "Francis Bacon",
+    "wikidataId": "Q37388",
+    "lane": "avrupa",
+    "school": "empirist",
+    "birth": 1561,
+    "death": 1626,
+    "circa": false,
+    "place": "Londra, İngiltere",
+    "ideas": [
+      "Bilgi güçtür; doğayı anlamak için tümevarımsal deney ve gözlem yöntemi kurulmalıdır.",
+      "Zihni yanıltan dört put (idol) temizlenmeden sağlıklı bilime ulaşılamaz.",
+      "Bilim, skolastik tartışmalar yerine insan yaşamını iyileştirmeyi hedeflemelidir."
+    ],
+    "works": ["Novum Organum", "Yeni Atlantis"],
+    "themes": ["bilginin-kaynagi"],
+    "sources": ["Stanford Encyclopedia of Philosophy: Francis Bacon"]
+  },
+  {
+    "id": "descartes",
+    "name": "René Descartes",
+    "wikidataId": "Q9191",
+    "lane": "avrupa",
+    "school": "rasyonalist",
+    "birth": 1596,
+    "death": 1650,
+    "circa": false,
+    "place": "Fransa / Hollanda",
+    "ideas": [
+      "Yöntemli şüphe sonucunda ulaşılan ilk kesinlik: 'Düşünüyorum, öyleyse varım.'",
+      "Ruh (düşünen töz) ile beden (yer kaplayan töz) birbirinden ayrı iki tözdür.",
+      "Kesin bilgi duyulardan değil, aklın açık ve seçik fikirlerinden doğar."
+    ],
+    "works": ["Yöntem Üzerine Konuşma", "Meditasyonlar"],
+    "themes": ["ruh-beden", "bilginin-kaynagi", "tanrinin-varligi"],
+    "sources": ["Descartes, Meditasyonlar", "Stanford Encyclopedia of Philosophy: Descartes"]
+  },
+  {
+    "id": "hobbes",
+    "name": "Thomas Hobbes",
+    "wikidataId": "Q37621",
+    "lane": "avrupa",
+    "school": "empirist",
+    "birth": 1588,
+    "death": 1679,
+    "circa": false,
+    "place": "Malmesbury / Londra",
+    "ideas": [
+      "Doğa durumunda 'herkesin herkesle savaşı' vardır; düzen toplumsal sözleşmeyle kurulur.",
+      "Zihin ve düşünce dahil tüm gerçeklik maddi hareket yasalarına indirgenebilir.",
+      "Özgürlük, engellerin yokluğu içinde eyleyebilmektir."
+    ],
+    "works": ["Leviathan", "De Cive"],
+    "themes": ["etik-iyi-yasam", "ruh-beden", "ozgur-irade"],
+    "sources": ["Stanford Encyclopedia of Philosophy: Thomas Hobbes"]
+  },
+  {
+    "id": "spinoza",
+    "name": "Baruch Spinoza",
+    "wikidataId": "Q35802",
+    "lane": "avrupa",
+    "school": "rasyonalist",
+    "birth": 1632,
+    "death": 1677,
+    "circa": false,
+    "place": "Amsterdam / Lahey",
+    "ideas": [
+      "Tanrı ve Doğa (Deus sive Natura) tek ve bölünmez bir tözdür.",
+      "Zihin ve beden ayrı tözler değil, aynı birliğin iki farklı niteliğidir.",
+      "Özgürlük, nedensiz keyfilik değil, doğanın zorunluluğunu akılla kavramaktır."
+    ],
+    "works": ["Etika", "Teolojik-Politik İnceleme"],
+    "themes": ["ruh-beden", "tanrinin-varligi", "ozgur-irade", "etik-iyi-yasam"],
+    "sources": ["Stanford Encyclopedia of Philosophy: Spinoza"]
+  },
+  {
+    "id": "locke",
+    "name": "John Locke",
+    "wikidataId": "Q9353",
+    "lane": "avrupa",
+    "school": "empirist",
+    "birth": 1632,
+    "death": 1704,
+    "circa": false,
+    "place": "İngiltere",
+    "ideas": [
+      "İnsan zihni doğuştan boş bir levhadır (tabula rasa); tüm bilgi deneyimden gelir.",
+      "Yaşam, özgürlük ve mülkiyet devredilemez doğal haklardır.",
+      "Siyasal iktidar yönetilenlerin rızasına dayanır; hoşgörü toplumsal barışın şartıdır."
+    ],
+    "works": ["İnsan Anlığı Üzerine Bir Deneme", "Yönetim Üzerine İki İnceleme"],
+    "themes": ["bilginin-kaynagi", "etik-iyi-yasam"],
+    "sources": ["Stanford Encyclopedia of Philosophy: John Locke"]
+  },
+  {
+    "id": "leibniz",
+    "name": "Gottfried Wilhelm Leibniz",
+    "wikidataId": "Q9047",
+    "lane": "avrupa",
+    "school": "rasyonalist",
+    "birth": 1646,
+    "death": 1716,
+    "circa": false,
+    "place": "Leipzig / Hannover",
+    "ideas": [
+      "Evren basit, ruhsal kuvvet merkezleri olan monadlardan oluşur.",
+      "Yeter Neden İlkesi: hiçbir şey nedensiz gerçekleşmez; bu mümkün dünyaların en iyisidir.",
+      "Zihin ile beden önceden kurulmuş bir uyum (armoni) içinde işler."
+    ],
+    "works": ["Monadoloji", "Teodise"],
+    "themes": ["ruh-beden", "tanrinin-varligi", "bilginin-kaynagi"],
+    "sources": ["Stanford Encyclopedia of Philosophy: Leibniz"]
+  },
+  {
+    "id": "hume",
+    "name": "David Hume",
+    "wikidataId": "Q37160",
+    "lane": "avrupa",
+    "school": "empirist",
+    "birth": 1711,
+    "death": 1776,
+    "circa": false,
+    "place": "Edinburgh, İskoçya",
+    "ideas": [
+      "Nedensellik duyularda doğrudan görülmez; zihnin alışkanlık ve çağrışımından doğar.",
+      "Ahlak akıldan çok duygudaşlık ve tutkulara dayanır; 'olan'dan 'olması gereken' çıkmaz.",
+      "Tasarımdan yola çıkan Tanrı kanıtları deneyim sınırlarını aşar."
+    ],
+    "works": ["İnsan Doğası Üzerine Bir İnceleme", "İnsanın Anlama Yetisi Üzerine"],
+    "themes": ["bilginin-kaynagi", "etik-iyi-yasam", "tanrinin-varligi", "ozgur-irade"],
+    "sources": ["Stanford Encyclopedia of Philosophy: David Hume"]
+  },
+  {
+    "id": "rousseau",
+    "name": "Jean-Jacques Rousseau",
+    "wikidataId": "Q6527",
+    "lane": "avrupa",
+    "school": "varoluscu",
+    "birth": 1712,
+    "death": 1778,
+    "circa": false,
+    "place": "Cenevre / Paris",
+    "ideas": [
+      "İnsan özgür doğar ama toplumun eşitsizlikleri içinde zincire vurulur.",
+      "Meşru egemenlik halkın ortak iyiyi gözeten Genel İradesindedir.",
+      "Eğitim çocuğun doğal gelişimine saygı duymalıdır."
+    ],
+    "works": ["Toplum Sözleşmesi", "Emile"],
+    "themes": ["etik-iyi-yasam", "ozgur-irade"],
+    "sources": ["Stanford Encyclopedia of Philosophy: Jean Jacques Rousseau"]
+  },
+  {
+    "id": "kant",
+    "name": "Immanuel Kant",
+    "wikidataId": "Q9312",
+    "lane": "avrupa",
+    "school": "rasyonalist",
+    "birth": 1724,
+    "death": 1804,
+    "circa": false,
+    "place": "Königsberg, Prusya",
+    "ideas": [
+      "Bilgi deneyimle başlar ama zihnin a priori kategorileriyle biçimlenir (Kopernik Devrimi).",
+      "Koşulsuz Buyruk: yalnızca evrensel bir yasa olmasını isteyebileceğin ilkeye göre eyle.",
+      "İnsanlar araç olarak değil, her zaman kendi başına bir amaç olarak görülmelidir."
+    ],
+    "works": ["Saf Aklın Eleştirisi", "Pratik Aklın Eleştirisi"],
+    "themes": ["bilginin-kaynagi", "etik-iyi-yasam", "ozgur-irade", "tanrinin-varligi"],
+    "sources": ["Stanford Encyclopedia of Philosophy: Immanuel Kant"]
+  },
+  {
+    "id": "erasmus-darwin",
+    "name": "Erasmus Darwin",
+    "wikidataId": "Q211884",
+    "lane": "avrupa",
+    "school": "evrimci",
+    "birth": 1731,
+    "death": 1802,
+    "circa": false,
+    "place": "Lichfield / Derby, İngiltere",
+    "ideas": [
+      "Tüm sıcakkanlı canlıların tek bir canlı liften (ortak köken) türemiş olabileceğini savundu.",
+      "Canlılar gereksinim ve çevre etkileriyle kuşaklar boyunca değişime uğrar.",
+      "Evrim fikrini torunu Charles Darwin'den yarım yüzyıl önce Zoonomia'da dile getirdi."
+    ],
+    "works": ["Zoonomia", "Doğa Tapınağı"],
+    "themes": ["evrim-degisim"],
+    "sources": ["Erasmus Darwin, Zoonomia"]
+  },
+  {
+    "id": "lamarck",
+    "name": "Jean-Baptiste Lamarck",
+    "wikidataId": "Q82122",
+    "lane": "avrupa",
+    "school": "evrimci",
+    "birth": 1744,
+    "death": 1829,
+    "circa": false,
+    "place": "Bazentin / Paris, Fransa",
+    "ideas": [
+      "Türler sabit değildir; zamanla basitten karmaşığa doğru dönüşür (ilk kapsamlı evrim kuramı).",
+      "Çevre değişimleri canlılarda yeni ihtiyaçlar doğurur; kullanılan organlar gelişir.",
+      "Kazanılmış özelliklerin kalıtımı yoluyla uyumun aktarıldığını öne sürmüştür."
+    ],
+    "works": ["Philosophie Zoologique (Zooloji Felsefesi)"],
+    "themes": ["evrim-degisim"],
+    "sources": ["Jean-Baptiste Lamarck, Philosophie Zoologique"]
+  },
+  {
+    "id": "hegel",
+    "name": "Georg Wilhelm Friedrich Hegel",
+    "wikidataId": "Q9235",
+    "lane": "avrupa",
+    "school": "rasyonalist",
+    "birth": 1770,
+    "death": 1831,
+    "circa": false,
+    "place": "Stuttgart / Berlin",
+    "ideas": [
+      "Gerçeklik ve tarih diyalektik bir süreç (çelişkilerin aşılması) içinde gelişir.",
+      "Tarih, Tin'in (Geist) özgürlük bilincine doğru ilerleyişidir.",
+      "Hakikat parçada değil, tarihsel ve kavramsal bütündedir."
+    ],
+    "works": ["Tinin Görüngübilimi", "Mantık Bilimi"],
+    "themes": ["evrim-degisim", "bilginin-kaynagi", "ozgur-irade"],
+    "sources": ["Stanford Encyclopedia of Philosophy: Hegel"]
+  },
+  {
+    "id": "schopenhauer",
+    "name": "Arthur Schopenhauer",
+    "wikidataId": "Q38193",
+    "lane": "avrupa",
+    "school": "varoluscu",
+    "birth": 1788,
+    "death": 1860,
+    "circa": false,
+    "place": "Danzig / Frankfurt",
+    "ideas": [
+      "Dünya kör ve doyumsuz bir yaşama istencinin (Wille) görünüşüdür.",
+      "Acıdan geçici kurtuluş sanat seyri ve diğer canlılara duyulan merhametle mümkündür.",
+      "Upanişadlar ve Budizm ile Batı metafiziğini diyaloga sokmuştur."
+    ],
+    "works": ["İsteme ve Tasarım Olarak Dünya"],
+    "themes": ["ozgur-irade", "etik-iyi-yasam", "ruh-beden"],
+    "sources": ["Stanford Encyclopedia of Philosophy: Schopenhauer"]
+  },
+  {
+    "id": "darwin",
+    "name": "Charles Darwin",
+    "wikidataId": "Q1035",
+    "lane": "avrupa",
+    "school": "evrimci",
+    "birth": 1809,
+    "death": 1882,
+    "circa": false,
+    "place": "Shrewsbury / Down House, İngiltere",
+    "ideas": [
+      "Tüm canlı türleri ortak bir atadan dallanarak zamanla değişime uğramıştır.",
+      "Doğal seçilim, kalıtsal çeşitlilik içinden çevreye uyum sağlayan özellikleri öne çıkarır.",
+      "İnsan zihni ve ahlaki duyguları da biyolojik evrim sürekliliği içinde açıklanabilir."
+    ],
+    "works": ["Türlerin Kökeni", "İnsanın Türeyişi"],
+    "themes": ["evrim-degisim", "etik-iyi-yasam"],
+    "sources": ["Charles Darwin, Türlerin Kökeni", "Stanford Encyclopedia of Philosophy: Darwinism"]
+  },
+  {
+    "id": "marx",
+    "name": "Karl Marx",
+    "wikidataId": "Q9061",
+    "lane": "avrupa",
+    "school": "varoluscu",
+    "birth": 1818,
+    "death": 1883,
+    "circa": false,
+    "place": "Trier / Londra",
+    "ideas": [
+      "Tarihi belirleyen soyut fikirler değil, maddi üretim ilişkileri ve sınıf çatışmalarıdır.",
+      "Kapitalist işbölümünde emekçi ürettiği ürüne ve kendi doğasına yabancılaşır.",
+      "Filozoflar dünyayı yalnızca yorumlamıştır; asıl mesele onu değiştirmektir."
+    ],
+    "works": ["Kapital", "Komünist Manifesto", "Alman İdeolojisi"],
+    "themes": ["evrim-degisim", "etik-iyi-yasam"],
+    "sources": ["Stanford Encyclopedia of Philosophy: Karl Marx"]
+  },
+  {
+    "id": "spencer",
+    "name": "Herbert Spencer",
+    "wikidataId": "Q144535",
+    "lane": "avrupa",
+    "school": "evrimci",
+    "birth": 1820,
+    "death": 1903,
+    "circa": false,
+    "place": "Derby / Londra",
+    "ideas": [
+      "Evrimi kozmos, biyoloji, psikoloji ve toplumun genel gelişim yasası olarak yorumlamıştır.",
+      "'En uyumlu olanın hayatta kalması' ifadesini literatüre kazandırmıştır.",
+      "Toplumlar basitten karmaşığa ve farklılaşmış yapıya doğru evrilir."
+    ],
+    "works": ["İlk İlkeler", "Sosyolojinin İlkeleri"],
+    "themes": ["evrim-degisim", "etik-iyi-yasam"],
+    "sources": ["Stanford Encyclopedia of Philosophy: Herbert Spencer"]
+  },
+  {
+    "id": "wallace",
+    "name": "Alfred Russel Wallace",
+    "wikidataId": "Q160627",
+    "lane": "avrupa",
+    "school": "evrimci",
+    "birth": 1823,
+    "death": 1913,
+    "circa": false,
+    "place": "Usk / Malay Takımadaları / İngiltere",
+    "ideas": [
+      "Darwin'den bağımsız olarak doğal seçilim yoluyla türlerin değişimini keşfetmiştir.",
+      "Biyocoğrafyanın kurucusu olarak türlerin dağılımını coğrafi sınırlarla açıklamıştır.",
+      "İnsan zihninin yüksek yetilerinin tek başına seçilimle açıklanıp açıklanamayacağını tartışmıştır."
+    ],
+    "works": ["Malay Takımadaları", "Darwinism"],
+    "themes": ["evrim-degisim", "ruh-beden"],
+    "sources": ["Alfred Russel Wallace, Darwinism"]
+  },
+  {
+    "id": "huxley",
+    "name": "Thomas Henry Huxley",
+    "wikidataId": "Q184366",
+    "lane": "avrupa",
+    "school": "evrimci",
+    "birth": 1825,
+    "death": 1895,
+    "circa": false,
+    "place": "Ealing / Londra",
+    "ideas": [
+      "Darwin'in evrim kuramının en güçlü savunucusu ('Darwin'in Buldogu') olmuştur.",
+      "İnsanın doğadaki yerini karşılaştırmalı anatomiyle diğer primatlarla bağlantılı göstermiştir.",
+      "Bilinemezcilik (agnostisizm) kavramını ortaya atarak kanıtsız kesinlik iddialarını reddetmiştir."
+    ],
+    "works": ["İnsanın Doğadaki Yeri Üzerine Kanıtlar", "Evrim ve Etik"],
+    "themes": ["evrim-degisim", "bilginin-kaynagi", "etik-iyi-yasam"],
+    "sources": ["T. H. Huxley, Man's Place in Nature"]
+  },
+  {
+    "id": "nietzsche",
+    "name": "Friedrich Nietzsche",
+    "wikidataId": "Q9358",
+    "lane": "avrupa",
+    "school": "varoluscu",
+    "birth": 1844,
+    "death": 1900,
+    "circa": false,
+    "place": "Röcken / Basel / Sils Maria",
+    "ideas": [
+      "'Tanrı öldü': mutlak değerlerin çöküşü karşısında insan kendi değerlerini yaratmalıdır.",
+      "Ahlakın soykütüğü değerlerin tarihsel güç ilişkileriyle evrildiğini gösterir.",
+      "Üstinsan (Übermensch) ve bengi dönüş yaşamı tüm acısıyla onaylamaktır."
+    ],
+    "works": ["Böyle Buyurdu Zerdüşt", "Ahlakın Soykütüğü Üzerine"],
+    "themes": ["etik-iyi-yasam", "tanrinin-varligi", "ozgur-irade"],
+    "sources": ["Stanford Encyclopedia of Philosophy: Friedrich Nietzsche"]
+  },
+  {
+    "id": "bergson",
+    "name": "Henri Bergson",
+    "wikidataId": "Q42156",
+    "lane": "avrupa",
+    "school": "evrimci",
+    "birth": 1859,
+    "death": 1941,
+    "circa": false,
+    "place": "Paris, Fransa",
+    "ideas": [
+      "Yaratıcı Evrim: yaşam mekanik tekrar değil, yeni biçimler üreten bir yaşam atılımıdır (élan vital).",
+      "Yaşanan gerçek zaman (süre / durée) saat zamanına indirgenemez.",
+      "Sezgi, analitik zekânın dondurduğu akışı doğrudan kavrar."
+    ],
+    "works": ["Yaratıcı Evrim", "Zaman ve Özgür İrade"],
+    "themes": ["evrim-degisim", "ozgur-irade", "bilginin-kaynagi"],
+    "sources": ["Stanford Encyclopedia of Philosophy: Henri Bergson"]
+  },
+  {
+    "id": "russell",
+    "name": "Bertrand Russell",
+    "wikidataId": "Q33760",
+    "lane": "avrupa",
+    "school": "empirist",
+    "birth": 1872,
+    "death": 1970,
+    "circa": false,
+    "place": "Trellech / Cambridge",
+    "ideas": [
+      "Mantıksal çözümleme dildeki belirsizliklerden doğan sahte felsefi sorunları temizler.",
+      "Matematik temelinde mantıksal yapılara dayanır (Principia Mathematica).",
+      "Bilimsel şüphecilik ve insancıl barışçılık dogmatizme karşıdır."
+    ],
+    "works": ["Felsefe Sorunları", "Principia Mathematica", "Batı Felsefesi Tarihi"],
+    "themes": ["bilginin-kaynagi", "tanrinin-varligi", "etik-iyi-yasam"],
+    "sources": ["Stanford Encyclopedia of Philosophy: Bertrand Russell"]
+  },
+  {
+    "id": "wittgenstein",
+    "name": "Ludwig Wittgenstein",
+    "wikidataId": "Q9391",
+    "lane": "avrupa",
+    "school": "empirist",
+    "birth": 1889,
+    "death": 1951,
+    "circa": false,
+    "place": "Viyana / Cambridge",
+    "ideas": [
+      "Dilimin sınırları dünyamın sınırlarını belirler; üzerinde konuşulamayan hakkında susulmalıdır.",
+      "Geç döneminde anlamı sabit resimlerden değil, gündelik 'dil oyunları' içindeki kullanımdan türetir.",
+      "Felsefe kuram kurmaktan çok kavramsal düğümleri çözen bir etkinliktir."
+    ],
+    "works": ["Tractatus Logico-Philosophicus", "Felsefi Soruşturmalar"],
+    "themes": ["bilginin-kaynagi"],
+    "sources": ["Stanford Encyclopedia of Philosophy: Ludwig Wittgenstein"]
+  },
+  {
+    "id": "heidegger",
+    "name": "Martin Heidegger",
+    "wikidataId": "Q48301",
+    "lane": "avrupa",
+    "school": "varoluscu",
+    "birth": 1889,
+    "death": 1976,
+    "circa": false,
+    "place": "Meßkirch / Freiburg",
+    "ideas": [
+      "Batı metafiziği var olanlarla uğraşırken Varlık sorusunun kendisini unutmuştur.",
+      "İnsan (Dasein) dünyaya fırlatılmış, kendi varlığını zamansallık ve ölüm ufku içinde kuran varlıktır.",
+      "Modern teknoloji dünyayı yalnızca kullanılacak bir 'yedek stok'a dönüştürme tehlikesi taşır."
+    ],
+    "works": ["Varlık ve Zaman"],
+    "themes": ["ruh-beden", "etik-iyi-yasam"],
+    "sources": ["Stanford Encyclopedia of Philosophy: Martin Heidegger"]
+  },
+  {
+    "id": "popper",
+    "name": "Karl Popper",
+    "wikidataId": "Q81244",
+    "lane": "avrupa",
+    "school": "empirist",
+    "birth": 1902,
+    "death": 1994,
+    "circa": false,
+    "place": "Viyana / Londra",
+    "ideas": [
+      "Bilimselliğin ölçütü doğrulanabilirlik değil, yanlışlanabilirliktir (falsifiability).",
+      "Bilgi deneme ve yanılmanın ayıklanmasıyla evrimsel bir süreç gibi ilerler.",
+      "Açık toplum, eleştiriye açık ve iktidarın barışçıl değişebildiği düzendir."
+    ],
+    "works": ["Bilimsel Araştırmanın Mantığı", "Açık Toplum ve Düşmanları"],
+    "themes": ["bilginin-kaynagi", "evrim-degisim"],
+    "sources": ["Stanford Encyclopedia of Philosophy: Karl Popper"]
+  },
+  {
+    "id": "sartre",
+    "name": "Jean-Paul Sartre",
+    "wikidataId": "Q9364",
+    "lane": "avrupa",
+    "school": "varoluscu",
+    "birth": 1905,
+    "death": 1980,
+    "circa": false,
+    "place": "Paris, Fransa",
+    "ideas": [
+      "Varoluş özden önce gelir: insan önce var olur, sonra seçimleriyle kendini tanımlar.",
+      "İnsan özgürlüğe mahkûmdur ve her seçiminde tüm insanlık adına sorumluluk taşır.",
+      "Başkalarının bakışı özneyi nesneleştirme gerilimi yaratır."
+    ],
+    "works": ["Varlık ve Hiçlik", "Varoluşçuluk Bir Hümanizmdir"],
+    "themes": ["ozgur-irade", "etik-iyi-yasam", "tanrinin-varligi"],
+    "sources": ["Stanford Encyclopedia of Philosophy: Jean-Paul Sartre"]
+  },
+  {
+    "id": "beauvoir",
+    "name": "Simone de Beauvoir",
+    "wikidataId": "Q7197",
+    "lane": "avrupa",
+    "school": "varoluscu",
+    "birth": 1908,
+    "death": 1986,
+    "circa": false,
+    "place": "Paris, Fransa",
+    "ideas": [
+      "Kadın doğulmaz, kadın olunur: toplumsal cinsiyet biyolojik değil tarihsel-kültürel bir kurgudur.",
+      "Özgürlük ancak başkalarının özgürlüğünü de istediğimizde sahici olur (belirsizlik etiği).",
+      "Öteki konumuna itilen öznelerin kurtuluşu karşılıklı tanımaya dayanır."
+    ],
+    "works": ["İkinci Cins", "Belirsizlik Etiği Üzerine"],
+    "themes": ["etik-iyi-yasam", "ozgur-irade"],
+    "sources": ["Stanford Encyclopedia of Philosophy: Simone de Beauvoir"]
+  },
+  {
+    "id": "mayr",
+    "name": "Ernst Mayr",
+    "wikidataId": "Q5354",
+    "lane": "avrupa",
+    "school": "evrimci",
+    "birth": 1904,
+    "death": 2005,
+    "circa": false,
+    "place": "Kempten / Cambridge, Massachusetts",
+    "ideas": [
+      "Modern Evrim Sentezi'nin kurucularından; türleşmeyi coğrafi yalıtımla açıkladı.",
+      "Biyolojik tür kavramını (birbiriyle üreyebilen doğal popülasyonlar) yerleştirdi.",
+      "Biyoloji, fizik yasalarına indirgenemeyen tarihsel ve popülasyon temelli bir bilimdir."
+    ],
+    "works": ["Systematics and the Origin of Species", "Evrim Nedir?"],
+    "themes": ["evrim-degisim", "bilginin-kaynagi"],
+    "sources": ["Ernst Mayr, What Evolution Is"]
+  },
+  {
+    "id": "gould",
+    "name": "Stephen Jay Gould",
+    "wikidataId": "Q192691",
+    "lane": "avrupa",
+    "school": "evrimci",
+    "birth": 1941,
+    "death": 2002,
+    "circa": false,
+    "place": "New York / Cambridge, Massachusetts",
+    "ideas": [
+      "Sıçramalı Denge: türler uzun kararlı dönemlerin ardından görece hızlı değişim evreleri geçirir.",
+      "Evrim önceden belirlenmiş bir 'ilerleme merdiveni' değil, tarihsel rastlantılara açık bir çalıdır.",
+      "Bilim ve din ayrı yetki alanlarına (NOMA) sahiptir."
+    ],
+    "works": ["Harika Hayat", "Darwin ve Sonrası"],
+    "themes": ["evrim-degisim", "bilginin-kaynagi"],
+    "sources": ["Stephen Jay Gould, Wonderful Life"]
+  },
+  {
+    "id": "dennett",
+    "name": "Daniel Dennett",
+    "wikidataId": "Q215760",
+    "lane": "avrupa",
+    "school": "evrimci",
+    "birth": 1942,
+    "death": 2024,
+    "circa": false,
+    "place": "Boston / Medford",
+    "ideas": [
+      "Doğal seçilim yalnızca biyolojiyi değil zihin, kültür ve bilinci de açıklayan 'evrensel asit'tir.",
+      "Bilinç tek bir merkezî tiyatroda değil, beyindeki çoklu paralel taslaklarla ortaya çıkar.",
+      "Özgür irade determinizmle bağdaşabilir; evrimle gelişen seçme kapasitesidir."
+    ],
+    "works": ["Darwin'in Tehlikeli Fikri", "Açıklanmış Bilinç"],
+    "themes": ["evrim-degisim", "ruh-beden", "ozgur-irade"],
+    "sources": ["Daniel Dennett, Darwin's Dangerous Idea"]
+  },
+  {
+    "id": "dawkins",
+    "name": "Richard Dawkins",
+    "wikidataId": "Q44461",
+    "lane": "avrupa",
+    "school": "evrimci",
+    "birth": 1941,
+    "death": null,
+    "circa": false,
+    "place": "Nairobi / Oxford",
+    "ideas": [
+      "Doğal seçilimin temel birimi birey veya grup değil, kendini kopyalayan gendir (Bencil Gen).",
+      "Kültürel aktarım birimleri olan 'mem'ler de biyolojik genlere benzer bir evrimsel seçilimden geçer.",
+      "Karmaşık biyolojik tasarım görünümü kör saatçi mekanizmasıyla (birikimli seçilim) açıklanır."
+    ],
+    "works": ["Bencil Gen", "Kör Saatçi", "Tanrı Yanılgısı"],
+    "themes": ["evrim-degisim", "tanrinin-varligi"],
+    "sources": ["Richard Dawkins, The Selfish Gene"]
+  },
+  {
+    "id": "haci-bektas",
+    "name": "Hacı Bektâş-ı Velî",
+    "wikidataId": "Q470239",
+    "lane": "anadolu-turkiye",
+    "school": "tasavvuf",
+    "birth": 1209,
+    "death": 1271,
+    "circa": true,
+    "place": "Nişabur / Sulucakarahöyük (Nevşehir)",
+    "ideas": [
+      "Bilimden gidilmeyen yolun sonu karanlıktır; akıl ve gönül arınması birlikte yürür.",
+      "Yetmiş iki millete bir gözle bakmak Anadolu hümanizmasının temelidir.",
+      "Eline, beline, diline sahip olma ilkesi toplumsal ahlakın özüdür."
+    ],
+    "works": ["Makâlât"],
+    "themes": ["etik-iyi-yasam", "bilginin-kaynagi"],
+    "sources": ["TDV İslam Ansiklopedisi: Hacı Bektâş-ı Velî"]
+  },
+  {
+    "id": "mevlana",
+    "name": "Mevlânâ Celâleddîn-i Rûmî",
+    "wikidataId": "Q43347",
+    "lane": "anadolu-turkiye",
+    "school": "tasavvuf",
+    "birth": 1207,
+    "death": 1273,
+    "circa": false,
+    "place": "Belh / Konya",
+    "ideas": [
+      "İlahi aşk, insanı benlik sınırlarından arındırıp hakikate ulaştıran temel güçtür.",
+      "Varlık durağan değildir; cansızdan bitkiye, hayvana, insana doğru sürekli bir tekâmül içindedir.",
+      "İnsan sevgisi ve hoşgörü biçimsel ayrımların ötesine geçer."
+    ],
+    "works": ["Mesnevî", "Dîvân-ı Kebîr", "Fîhi Mâ Fîh"],
+    "themes": ["evrim-degisim", "tanrinin-varligi", "etik-iyi-yasam"],
+    "sources": ["Mevlânâ, Mesnevî", "TDV İslam Ansiklopedisi: Mevlânâ Celâleddîn-i Rûmî"]
+  },
+  {
+    "id": "yunus-emre",
+    "name": "Yunus Emre",
+    "wikidataId": "Q334901",
+    "lane": "anadolu-turkiye",
+    "school": "tasavvuf",
+    "birth": 1238,
+    "death": 1320,
+    "circa": true,
+    "place": "Eskişehir / Anadolu",
+    "ideas": [
+      "'İlim ilim bilmektir, ilim kendin bilmektir': bilginin amacı öz-farkındalık ve insan sevgisidir.",
+      "Yaratılanı Yaratan'dan ötürü sevmek biçimsel dogmatizmi aşar.",
+      "Anadolu Türkçesini derin bir felsefi ve şiirsel anlatım diline dönüştürmüştür."
+    ],
+    "works": ["Risâletü'n-Nushiyye", "Dîvân"],
+    "themes": ["etik-iyi-yasam", "tanrinin-varligi"],
+    "sources": ["TDV İslam Ansiklopedisi: Yunus Emre"]
+  },
+  {
+    "id": "molla-fenari",
+    "name": "Molla Fenârî",
+    "wikidataId": "Q6896332",
+    "lane": "anadolu-turkiye",
+    "school": "kelam-islam",
+    "birth": 1350,
+    "death": 1431,
+    "circa": false,
+    "place": "Bursa, Osmanlı",
+    "ideas": [
+      "Mantık, fıkıh ve İbn Arabî tasavvufunu Osmanlı medrese geleneğinde sentezlemiştir.",
+      "İsâgûcî şerhiyle Osmanlı mantık eğitiminin temel çerçevesini kurmuştur.",
+      "Varlık birliği düşüncesini akli kanıtlama yöntemleriyle temellendirmiştir."
+    ],
+    "works": ["Misbâhu'l-Üns", "El-Fevâidü'l-Fenâriyye"],
+    "themes": ["bilginin-kaynagi", "tanrinin-varligi"],
+    "sources": ["TDV İslam Ansiklopedisi: Molla Fenârî"]
+  },
+  {
+    "id": "katip-celebi",
+    "name": "Kâtip Çelebi",
+    "wikidataId": "Q712405",
+    "lane": "anadolu-turkiye",
+    "school": "empirist",
+    "birth": 1609,
+    "death": 1657,
+    "circa": false,
+    "place": "İstanbul, Osmanlı",
+    "ideas": [
+      "Akli ilimler (felsefe ve matematik) ihmal edildiğinde toplum geriler; bilim evrenseldir.",
+      "Doğu ve Batı coğrafya-bilim kaynaklarını karşılaştırmalı biçimde değerlendirmiştir.",
+      "Toplumsal sorunlar tıbbi bir organizma gibi neden-sonuç ilişkisiyle çözümlenmelidir."
+    ],
+    "works": ["Keşfü'z-Zünûn", "Cihânnümâ", "Mîzânü'l-Hak"],
+    "themes": ["bilginin-kaynagi", "evrim-degisim"],
+    "sources": ["TDV İslam Ansiklopedisi: Kâtip Çelebi"]
+  },
+  {
+    "id": "ziya-gokalp",
+    "name": "Ziya Gökalp",
+    "wikidataId": "Q83275",
+    "lane": "anadolu-turkiye",
+    "school": "varoluscu",
+    "birth": 1876,
+    "death": 1924,
+    "circa": false,
+    "place": "Diyarbakır / İstanbul",
+    "ideas": [
+      "Kültür (hars) ile uygarlık (medeniyet) ayrımıyla modernleşme ve kimliği uzlaştırmaya çalıştı.",
+      "Toplumsal kurumlar bireylerin toplamından öte kolektif bilinç ve evrimle şekillenir.",
+      "Türkiye'de sosyoloji ve toplumsal felsefenin kurumsallaşmasına öncülük etti."
+    ],
+    "works": ["Türkçülüğün Esasları", "Türkleşmek, İslamlaşmak, Muasırlaşmak"],
+    "themes": ["evrim-degisim", "etik-iyi-yasam"],
+    "sources": ["TDV İslam Ansiklopedisi: Ziya Gökalp"]
+  },
+  {
+    "id": "hilmi-ziya-ulken",
+    "name": "Hilmi Ziya Ülken",
+    "wikidataId": "Q6090333",
+    "lane": "anadolu-turkiye",
+    "school": "varoluscu",
+    "birth": 1901,
+    "death": 1974,
+    "circa": false,
+    "place": "İstanbul / Ankara",
+    "ideas": [
+      "Varlık ve değerler tek bir boyuta indirgenemez; insan ikili gerilim (dyad) içinde yaratır.",
+      "Türkiye'de çağdaş düşüncenin ve İslam felsefesi tarihinin kapsamlı haritasını çıkarmıştır.",
+      "Aşk ve ahlak sonlu insanın sonsuzla kurduğu yaratıcı köprüdür."
+    ],
+    "works": ["Türkiye'de Çağdaş Düşünce Tarihi", "Aşk Ahlakı", "Varlık ve Oluş"],
+    "themes": ["etik-iyi-yasam", "bilginin-kaynagi", "evrim-degisim"],
+    "sources": ["TDV İslam Ansiklopedisi: Hilmi Ziya Ülken"]
+  },
+  {
+    "id": "mengusoglu",
+    "name": "Takiyettin Mengüşoğlu",
+    "wikidataId": "Q7678418",
+    "lane": "anadolu-turkiye",
+    "school": "varoluscu",
+    "birth": 1905,
+    "death": 1984,
+    "circa": false,
+    "place": "Malatya / İstanbul",
+    "ideas": [
+      "İnsan yalnızca akıl ya da yalnızca biyoloji değildir; eyleyen, değer üreten somut bir bütündür.",
+      "Felsefi antropoloji, insanı günlük yaşam fenomenleri ve tarihsel başarıları üzerinden inceler.",
+      "Özgürlük soyut bir kurgu değil, insanın yapıp etmelerinde somutlaşan bir olanaktır."
+    ],
+    "works": ["İnsan Felsefesi", "Felsefeye Giriş", "Kant ve Scheler'de İnsan Problemi"],
+    "themes": ["ruh-beden", "etik-iyi-yasam", "ozgur-irade"],
+    "sources": ["Takiyettin Mengüşoğlu, İnsan Felsefesi"]
+  },
+  {
+    "id": "nermi-uygur",
+    "name": "Nermi Uygur",
+    "wikidataId": "Q6080747",
+    "lane": "anadolu-turkiye",
+    "school": "varoluscu",
+    "birth": 1925,
+    "death": 2005,
+    "circa": false,
+    "place": "İstanbul",
+    "ideas": [
+      "Türkçeyi felsefe yapmanın özgün, berrak ve denemeci bir aracına dönüştürmüştür.",
+      "Dil insanın dünyayı yaşama, anlama ve kültür kurma biçimidir.",
+      "Gündelik yaşama özen ve 'içi dışına çeviren' eleştirel bakış felsefenin özüdür."
+    ],
+    "works": ["Dilin Gücü", "Kültür Kuramı", "Yaşama Felsefesi"],
+    "themes": ["bilginin-kaynagi", "etik-iyi-yasam"],
+    "sources": ["Nermi Uygur, Dilin Gücü"]
+  },
+  {
+    "id": "kucuradi",
+    "name": "İoanna Kuçuradi",
+    "wikidataId": "Q4717706",
+    "lane": "anadolu-turkiye",
+    "school": "varoluscu",
+    "birth": 1936,
+    "death": null,
+    "circa": false,
+    "place": "İstanbul / Ankara",
+    "ideas": [
+      "Değerler ve değerlendirme birbirinden ayrılmalıdır; etik karar somut tekil durumun bilgisine dayanır.",
+      "İnsan hakları, insanın tür olarak sahip olduğu yapısal olanakların korunmasının normatif temelidir.",
+      "Özgürlük keyfilik değil, değer bilincine dayalı sorumlulukla eylemde bulunabilmektir."
+    ],
+    "works": ["Etik", "İnsan ve Değerleri", "İnsan Hakları: Kavramları ve Sorunları"],
+    "themes": ["etik-iyi-yasam", "ozgur-irade"],
+    "sources": ["İoanna Kuçuradi, Etik", "Türkiye Felsefe Kurumu"]
+  }
+]

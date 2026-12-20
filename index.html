@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Düşünce Nehri — Felsefe Tarihi Atlası</title>
+  <meta name="description" content="MÖ 700'den günümüze felsefe tarihini zaman, coğrafya ve etki zincirleri üzerinde gösteren etkileşimli atlas." />
+
+  <!-- Kitap estetiği tipografi: Lora (serif başlıklar) + Inter (gövde ve UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%238E472A'/%3E%3Cpath d='M7 22c5-8 13-4 18-12' stroke='%23FFFDF8' stroke-width='3' stroke-linecap='round' fill='none'/%3E%3Ccircle cx='8' cy='21' r='2.5' fill='%23FFFDF8'/%3E%3Ccircle cx='24' cy='11' r='2.5' fill='%23FFFDF8'/%3E%3C/svg%3E" />
+
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <h1 class="brand-title">Düşünce Nehri</h1>
+        <span class="brand-subtitle">MÖ 700–2026</span>
+      </div>
+
+      <nav class="era-nav" aria-label="Dönem kısayolları">
+        <button type="button" class="era-btn is-active" data-era="all">Tümü</button>
+        <button type="button" class="era-btn" data-era="antik">Antik</button>
+        <button type="button" class="era-btn" data-era="ortacag">Ortaçağ</button>
+        <button type="button" class="era-btn" data-era="modern">Modern</button>
+        <button type="button" class="era-btn" data-era="evrim">Çağdaş</button>
+      </nav>
+
+      <div class="topbar-tools">
+        <div class="search-wrap" id="search-wrap">
+          <svg class="search-icon" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <circle cx="7" cy="7" r="4.6" stroke="currentColor" stroke-width="1.5" />
+            <path d="M10.6 10.6L13.7 13.7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+          </svg>
+          <input
+            type="search"
+            id="search-input"
+            class="search-input"
+            placeholder="Düşünür, eser, fikir…"
+            autocomplete="off"
+            aria-label="Düşünür, eser veya fikir ara"
+          />
+          <kbd class="search-kbd" id="search-kbd" aria-hidden="true">/</kbd>
+          <button type="button" id="search-clear-btn" class="search-clear-btn" aria-label="Aramayı temizle" hidden>
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M4.5 4.5l7 7M11.5 4.5l-7 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+            </svg>
+          </button>
+          <div id="search-results" class="search-results" role="listbox" hidden></div>
+        </div>
+
+        <div class="idea-select-wrap">
+          <label for="idea-select" class="sr-only">Fikir izi seç</label>
+          <select id="idea-select" class="idea-select" aria-label="Fikir izi seç">
+            <option value="">Fikir İzi…</option>
+          </select>
+        </div>
+
+        <button type="button" id="cursor-toggle-btn" class="tool-btn" aria-pressed="false" title="Paralel tarih zaman imlecini aç/kapat">
+          <svg class="tool-icon" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M8 2.2v11.6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="2 2" />
+            <circle cx="8" cy="5.2" r="2.2" fill="currentColor" />
+          </svg>
+          <span class="tool-btn-label">Zaman İmleci</span>
+        </button>
+
+        <div class="arrow-control" role="group" aria-label="Etki okları görünümü">
+          <button type="button" class="arrow-btn is-active" data-arrow-mode="bridges" title="Şeritler arası köprü etkileri öne çıkar">Köprü</button>
+          <button type="button" class="arrow-btn" data-arrow-mode="all" title="Tüm etki oklarını göster">Tümü</button>
+          <button type="button" class="arrow-btn" data-arrow-mode="none" title="Okları gizle (hover ile görünür)">Gizle</button>
+        </div>
+
+        <button type="button" id="theme-toggle" class="icon-btn theme-btn" title="Karanlık / Aydınlık mod" aria-label="Tema değiştir">
+          <svg class="theme-icon-sun" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+            <circle cx="9" cy="9" r="3.4" stroke="currentColor" stroke-width="1.5" />
+            <path d="M9 1.9v1.7M9 14.4v1.7M1.9 9h1.7M14.4 9h1.7M3.98 3.98l1.2 1.2M12.82 12.82l1.2 1.2M14.02 3.98l-1.2 1.2M5.18 12.82l-1.2 1.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+          </svg>
+          <svg class="theme-icon-moon" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+            <path d="M14.7 10.9A5.9 5.9 0 0 1 7.1 3.3a5.9 5.9 0 1 0 7.6 7.6Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <div id="idea-banner" class="idea-banner" hidden>
+      <div class="idea-banner-text">
+        <span class="idea-banner-title" id="idea-banner-title"></span>
+        <span class="idea-banner-desc" id="idea-banner-desc"></span>
+        <span class="idea-banner-stats" id="idea-banner-stats"></span>
+      </div>
+      <button type="button" id="idea-clear-btn" class="idea-clear-btn">Temizle ×</button>
+    </div>
+
+    <main class="workspace" id="workspace">
+
+      <div id="timeline-container" class="timeline-container" aria-label="Zaman çizelgesi"></div>
+
+      <button type="button" id="cursor-offscreen-btn" class="cursor-offscreen-btn" hidden></button>
+
+      <div id="onboarding-hint" class="onboarding-hint" role="status" hidden>
+        <span>Bir düşünüre tıkla · Tekerlekle yakınlaştır · <kbd>/</kbd> ile ara</span>
+        <button type="button" id="onboarding-dismiss-btn" class="onboarding-dismiss-btn" aria-label="İpucunu gizle">×</button>
+      </div>
+
+      <div class="floating-zoom" id="floating-zoom" role="group" aria-label="Görünüm ve yakınlaştırma kontrolleri">
+        <span class="viewport-range-label" id="viewport-range-label">MÖ 720 – 2036</span>
+        <span class="floating-zoom-sep" aria-hidden="true"></span>
+        <button type="button" id="zoom-out-btn" class="icon-btn" title="Uzaklaştır (−)" aria-label="Uzaklaştır">
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M3.5 8h9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+          </svg>
+        </button>
+        <button type="button" id="zoom-in-btn" class="icon-btn" title="Yakınlaştır (+)" aria-label="Yakınlaştır">
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M8 3.5v9M3.5 8h9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+          </svg>
+        </button>
+        <button type="button" id="zoom-reset-btn" class="text-btn" title="Tüm zaman aralığına dön">Sıfırla</button>
+      </div>
+
+      <div id="tooltip" class="tooltip" role="tooltip" hidden></div>
+      <div id="panel-backdrop" class="panel-backdrop" hidden></div>
+      <aside id="side-panel" class="side-panel" aria-label="Düşünür detay paneli" aria-hidden="true"></aside>
+    </main>
+
+    <section id="minimap-bar" class="minimap-bar" aria-label="Zaman çizelgesi genel bakışı">
+      <div id="minimap-container" class="minimap-container"></div>
+    </section>
+
+    <footer class="legend-bar">
+      <div class="legend-filter-wrap">
+        <div class="legend-items" id="legend-items" role="group" aria-label="Okul ve akım filtreleri"></div>
+        <button type="button" id="school-filter-clear" class="school-filter-clear" hidden>Temizle</button>
+      </div>
+
+      <div class="symbols-popover-wrap">
+        <button type="button" id="symbols-toggle-btn" class="symbols-toggle-btn" aria-expanded="false" aria-controls="symbols-popover">
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.4" />
+            <path d="M8 7.3v3.5M8 4.9h.01" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+          </svg>
+          <span>Semboller</span>
+        </button>
+
+        <div id="symbols-popover" class="symbols-popover" role="dialog" aria-label="Sembol açıklamaları" hidden>
+          <div class="symbols-popover-title">Harita Sembolleri</div>
+          <div class="symbols-popover-list">
+            <span class="symbol-item">
+              <span class="symbol-diamond" aria-hidden="true"></span>
+              Tarihsel olay (tıklayınca o yıla gider)
+            </span>
+            <span class="symbol-item">
+              <span class="symbol-sample symbol-bridge" aria-hidden="true"></span>
+              Şeritler arası köprü etkisi
+            </span>
+            <span class="symbol-item">
+              <span class="symbol-sample symbol-circa" aria-hidden="true"></span>
+              Kesikli uç: yaklaşık tarih
+            </span>
+            <span class="symbol-item">
+              <span class="symbol-sample symbol-living" aria-hidden="true"></span>
+              Açık uç: yaşayan düşünür
+            </span>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- D3.js v7 CDN (build adımı yok) -->
+  <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
