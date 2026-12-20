@@ -25,4 +25,4 @@ MÖ 700'den günümüze (2026) felsefe tarihini zaman, coğrafya ve etki zincirl
 - **Build command:** *(boş)*
 - **Build output directory:** *(boş veya `.`)*
 
-[`_headers`](_headers) güvenlik/önbellek başlıklarını ve [`_redirects`](_redirects) dosyası `scripts/` ile `reports/` klasörlerini canlıda gizleme kurallarını içerir.
+[`_headers`](_headers) güvenlik/önbellek başlıklarını ve [`.assetsignore`](.assetsignore) dosyası `scripts/`, `reports/` gibi dahili dosyaları canlı yüklemeden hariç tutma kurallarını içerir.

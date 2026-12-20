@@ -1,0 +1,8 @@
+scripts/
+reports/
+README.md
+.gitignore
+wrangler.jsonc
+wrangler.toml
+dist/
+*.zip
